@@ -1,7 +1,7 @@
 {
   "name": "bb-plugin-my-plugins",
-  "version": "0.1.0",
-  "description": "A BB sidebar page listing the plugins you installed directly (local path, git, npm).",
+  "version": "0.1.4",
+  "description": "A BB sidebar button that opens the Installed plugins page pre-filtered to Direct install (your own plugins).",
   "license": "MIT",
   "type": "module",
   "keywords": [
@@ -13,7 +13,7 @@
   },
   "bb": {
     "name": "My Plugins",
-    "description": "A dedicated sidebar page listing the plugins you installed directly — local path, git or npm — excluding BB builtins and BB Official store plugins.",
+    "description": "Adds a My Plugins sidebar page with a button that opens Installed plugins pre-filtered to Direct install — only the plugins you installed directly (local path, git, npm).",
     "branding": {
       "icon": "Packages"
     },

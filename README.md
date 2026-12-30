@@ -1,9 +1,12 @@
 # My Plugins
 
-A BB plugin that adds a **My Plugins** page to the left sidebar. The page lists
-the plugins you installed directly — local path (`path:`), git (`git:`) or npm
-(`npm:`) — and excludes BB builtins and BB Official store plugins. Each row
-shows the name, description, source kind, version and enabled state.
+A BB plugin that adds a **My Plugins** page to the left sidebar. Its button
+opens BB's own **Installed plugins** page pre-filtered to **Direct install** —
+only the plugins you installed directly (local path, git or npm), excluding BB
+builtins, BB Official store plugins and BB Community marketplace plugins.
+
+BB stores that filter in the URL (`/plugins?view=installed&source=user`), so the
+plugin uses BB's own navigation (`useBbNavigate().openUrl`) — no DOM hacks.
 
 ## NO CLAUDE
 
